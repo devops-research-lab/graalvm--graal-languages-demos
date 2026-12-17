@@ -9,7 +9,7 @@ Install GraalVM for JDK 24 and set the value of `JAVA_HOME` accordingly.
 We recommend using [SDKMAN!](https://sdkman.io/). (For other download options, see [GraalVM Downloads](https://www.graalvm.org/downloads/).)
 
 ```bash
-sdk install java 24-graal
+sdk install java 24.0.1-graal
 ```
 
 ## Run the Application
@@ -20,13 +20,8 @@ To start the demo, simply run:
 ./mvnw package mn:run
 ```
 
-When the demo runs, open the following URLs in a browser:
-
-- http://localhost:8080/photo/default
-- http://localhost:8080/photo/grayscale
-- http://localhost:8080/photo/colorize
-- http://localhost:8080/photo/fliph
-- http://localhost:8080/photo/flipv
+When the demo runs, open http://localhost:8080/ in a browser.
+To apply a specific effect, navigate to `http://localhost:8080/photo/<effect name>` (e.g., http://localhost:8080/photo/colorize).
 
 To compile the application with GraalVM Native Image, run:
 

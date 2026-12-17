@@ -36,7 +36,7 @@ jobs:
         '
     - uses: graalvm/setup-graalvm@v1
       with:
-        java-version: 24.0.0
+        java-version: 24.0.1
         distribution: graalvm
         github-token: ${{ secrets.GITHUB_TOKEN }}
         cache: maven
@@ -92,7 +92,7 @@ jobs:
         '
     - uses: graalvm/setup-graalvm@v1
       with:
-        java-version: 24.0.0
+        java-version: 24.0.1
         distribution: graalvm
         github-token: ${{ secrets.GITHUB_TOKEN }}
         cache: gradle
